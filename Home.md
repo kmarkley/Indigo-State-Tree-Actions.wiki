@@ -134,7 +134,7 @@ A variable with the same name a the Base Name always holds the current state:
 
     HouseState                      Home>Wake
 
-Another variable holds the prior state_(note the double-underscore)_:
+Another variable holds the prior state _(note the double-underscore)_:
 
     HouseState__PriorState          Away>Work
 
