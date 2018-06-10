@@ -193,7 +193,7 @@ the namespace of the state tree.
 * **Variable**  
 a variable whose value will be used as the _New State_.
 
-#### Revert To Prio State
+#### Revert To Prior State
 
 * **Base Name**  
 the namespace of the state tree.
