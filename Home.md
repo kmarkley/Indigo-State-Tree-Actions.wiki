@@ -134,6 +134,10 @@ A variable with the same name a the Base Name always holds the current state:
 
     HouseState                      Home>Wake
 
+Another variable holds the prior state_(note the double-underscore)_:
+
+    HouseState__PriorState          Away>Work
+
 And another for a time stamp _(note the double-underscore)_:
 
     HouseState__LastChange          2016-12-17 20:44:04.313000
@@ -188,6 +192,11 @@ the namespace of the state tree.
 
 * **Variable**  
 a variable whose value will be used as the _New State_.
+
+#### Revert To Prio State
+
+* **Base Name**  
+the namespace of the state tree.
 
 #### Add Context
 
